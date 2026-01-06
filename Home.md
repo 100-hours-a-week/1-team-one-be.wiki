@@ -118,7 +118,9 @@ deploy |
 <br />
 
 ## ERD
-> ERD 이미지 또는 링크 삽입
+- (ERDCLOUD - 바로가기)[https://www.erdcloud.com/d/TKS6KJq2CFgF6HkSB]
+- (ERD 설계 과정 - 노션 바로가기)[https://ahead-citrine-f63.notion.site/ERD-2dd577ab4aae8095a01deeef5a2886e3?source=copy_link]
+- (테이블 명세서 - 노션 바로가기)[https://ahead-citrine-f63.notion.site/2e0577ab4aae80e0b875db947bbfe5b2?source=copy_link]
 
 <br />
 
