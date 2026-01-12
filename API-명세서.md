@@ -1,0 +1,2 @@
+[API 명세서 작성 방식 - 노션 바로가기](https://ahead-citrine-f63.notion.site/API-2e1577ab4aae80fbadfbf6fd5a4f0dc6?source=copy_link)
+[API 명세서 - 스프레드시트 바로가기](https://docs.google.com/spreadsheets/d/1qN3V50ZM8gC8hzFTsEY-GF6-1b8j24m5x6kKT1gB1Lg/edit?usp=sharing)
