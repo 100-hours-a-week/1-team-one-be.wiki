@@ -125,9 +125,8 @@ deploy |
 <br />
 
 ## API
-1. [API 인증 흐름](API 인증 흐름 링크)
-2. [API 응답 규격](응답 규격 링크)
-3. [에러 메세지 목록](에러 목록 링크)
+1. [API 명세서 작성 과정 기록 - 노션 바로가기](https://ahead-citrine-f63.notion.site/API-2e1577ab4aae80fbadfbf6fd5a4f0dc6?source=copy_link)
+2. [API 명세서 - 시트 바로가기](https://docs.google.com/spreadsheets/d/1qN3V50ZM8gC8hzFTsEY-GF6-1b8j24m5x6kKT1gB1Lg/edit?usp=sharing)
 
 <br />
 
