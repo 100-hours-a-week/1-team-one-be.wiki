@@ -26,65 +26,56 @@
 ## 컨벤션 룰
 
 ### 1. 코드 스타일 가이드
-> 예시 <br>
-1. EditorConfig 설정
 
 설정 항목 | 값 | 설명
 -- | -- | --
-charset | utf-8 | 
-end_of_line | lf | 
-indent_style | space | 
-insert_final_newline | true | 
-trim_trailing_whitespace | true | 
-max_line_length | 120 | 
+charset | utf-8 | 파일 인코딩 통일
+end_of_line | lf | 개행 문자 통일
+indent_style | space | 탭 대신 스페이스 사용
+insert_final_newline | true | 파일 끝 개행 추가
+trim_trailing_whitespace | true | 라인 끝 공백 제거
+max_line_length | 120 | 한 줄 최대 길이
 
 ### 2. CheckStyle 설정
-> 예시 <br>
 
 항목 | 규칙
 -- | --
-클래스명 | 
-변수명 및 메서드명 | 
-상수명 | 
-패키지명 | 
-탭 사용 | 
-줄 바꿈 | 
-최대 라인 길이 | 
-제어문 블록 {} | 
-연산자 배치 | 
-import 순서 | 
-주석 스타일 | 
+클래스명 | PascalCase (예: OrderService, UserController)
+변수명 및 메서드명 | camelCase (예: findUserById, orderCount)
+상수명 | UPPER_SNAKE_CASE (예: MAX_RETRY_COUNT)
+패키지명 | lowercase + 점(.) 구분 (예: com.team.project.domain)
+탭 사용 | 금지 (space만 허용)
+줄 바꿈 | 규칙 위반 방지를 위해 포맷터 기준 준수(개행/공백 일관성 유지)
+최대 라인 길이 | 120자 (EditorConfig와 동일)
+제어문 블록 {} | 한 줄이라도 블록 사용 권장/강제 (가독성/실수 방지)
+연산자 배치 | 연산자/콤마/점(.) 등은 포맷터 기준으로 정렬(가독성 유지)
+import 순서 | 정렬 및 unused import 금지(자동 정리 기준 준수)
+주석 스타일 | TODO/FIXME 등 키워드는 규칙대로 작성(검색/관리 용이)
+
 
 ### 3. 커밋 메시지 컨벤션
-> 예시 
-<br>
 
 ** 커밋 메시지는 type: message 형식을 따르며, 아래의 규칙을 따릅니다. **  
 
 **제목 규칙**
 
-- 제목은 다음 대소문자 스타일 중 하나를 따라야 합니다:
-    - sentence-case
-    - start-case
-    - pascal-case
-    - upper-case
-    - lower-case
+- lower-case 사용
 - 제목 끝에 마침표(.)를 사용하지 않습니다.
 - 제목은 최소 5자 이상이어야 합니다.
 - 전체 헤더는 72자를 초과하지 않아야 합니다.
 
 타입 | 설명
 -- | --
-build | 
-chore | 
-content | 
-docs | 
-feat | 
-fix | 
-refactor | 
-style | 
-test | 
-deploy | 
+build | 빌드/의존성/설정 변경
+chore | 잡일성 변경(코드 영향 적음)
+content | 리소스/콘텐츠(문구, 데이터 등)
+docs | 문서 변경
+feat | 기능 추가
+fix | 버그 수정
+refactor | 리팩토링(동작 유지)
+style | 포맷/스타일(로직 변경 없음)
+test | 테스트 추가/수정
+deploy | 배포 관련 변경
 
 #### 커밋 메시지 형식
 <pre><code>type: 제목 (#이슈번호)
@@ -100,15 +91,19 @@ deploy |
 
 </code></pre>
 
-### 4. 추가 규칙
-> 예시 <br>
-<ul>
-<li>PR 제목은 커밋 메시지와 동일한 형식을 유지합니다.</li>
-<li>한 번의 PR은 하나의 목적을 가져야 합니다.</li>
-<li>코드 리뷰를 거친 후 병합을 수행합니다.</li>
-</ul>
-<p>이 컨벤션을 준수하여 팀의 코드 품질을 유지하고 원활한 협업을 진행합시다!</p>
-<!-- notionvc: template-id-placeholder -->
+### 4. 추가 규칙 (PR / 리뷰 / 머지)
+
+PR 제목은 커밋 메시지와 동일한 형식을 유지한다.
+
+예: feat: 결제 승인 플로우 구현 (#123)
+
+한 번의 PR은 하나의 목적만 가진다. (기능 + 리팩토링 + 포맷 섞지 말기)
+
+코드 리뷰 후 병합한다.
+
+Checkstyle/빌드/테스트가 실패하면 머지 불가를 원칙으로 한다.
+
+“작게 자주 머지”를 기본으로 한다. (큰 PR은 리뷰가 망가져)
 
 <br />
 
