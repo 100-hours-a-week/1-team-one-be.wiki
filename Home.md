@@ -1,7 +1,6 @@
-# 프로젝트 이름 Backend Wiki
+# 개발자 키우기 Backend Wiki
 
 ### [서비스 바로가기](https://dev.raisedeveloper.com/)
-[Backend Repository](https://github.com/100-hours-a-week/1-team-one-be)
 
 <br />
 
